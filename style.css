@@ -29,12 +29,10 @@ header {
 #inicio {
     width: 100%;
     min-height: calc(100vh - 46px);
-
     background-image:
         linear-gradient(#0003, #0003),
         url("./Pudim.png");
-
-    background-size: 100% 100%;
+    background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 
@@ -79,13 +77,13 @@ p {
 
 /* Página de valores */
 #valores {
-    min-height: auto;
+    width: 100%;
+    min-height: 100vh;
     background: #261811;
     color: white;
 
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;
     align-items: center;
 
     text-align: center;
@@ -98,20 +96,18 @@ p {
     margin-bottom: 8px;
 }
 
-/* Texto dos valores */
 #valores p {
-    margin-bottom: 8px;
+    margin-bottom: 25px;
 }
 
 /* Imagem dos preços */
 #valores img {
     width: 100%;
-    max-width: none;
-    height: 720px;
+    max-width: 900px;
+    height: auto;
     display: block;
-    object-fit: fill;
+    object-fit: contain;
     border-radius: 12px;
-    margin: 0;
 }
 
 /* Botão do Instagram */
@@ -131,4 +127,19 @@ p {
 .botao-instagram:hover {
     background: #e6b96e;
     transform: scale(1.05);
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 30px;
+    }
+
+    #valores h2 {
+        font-size: 32px;
+    }
+
+    #valores {
+        padding: 60px 12px 35px;
+    }
 }
