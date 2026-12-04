@@ -106,12 +106,12 @@ p {
 /* Imagem dos preços */
 #valores img {
     display: block;
-    width: 500%;
+    width: 100vw;
     max-width: none;
     height: auto;
-    object-fit: contain;
+    object-fit: fill;
     border-radius: 12px;
-    margin: 20px auto;
+    margin: 10px 0;
 }
 
 /* Botão do Instagram */
