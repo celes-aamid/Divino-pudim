@@ -102,17 +102,18 @@ p {
     margin-bottom: 25px;
 }
 
-/* Imagem dos preços */
 
+/* Imagem dos preços */
 #valores img {
     display: block;
-    width: 95%;
-    max-width: 1200px;
+    width: 100%;
+    max-width: none;
     height: auto;
-    object-fit: fill;
+    object-fit: contain;
     border-radius: 12px;
-    margin: 10px auto;
+    margin: 20px auto;
 }
+
 /* Botão do Instagram */
 .botao-instagram {
     display: inline-block;
