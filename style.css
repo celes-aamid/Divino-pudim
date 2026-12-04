@@ -29,9 +29,11 @@ header {
 #inicio {
     width: 100%;
     min-height: calc(100vh - 46px);
+
     background-image:
         linear-gradient(#0003, #0003),
         url("./Pudim.png");
+
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -102,12 +104,14 @@ p {
 
 /* Imagem dos preços */
 #valores img {
+    display: block;
     width: 100%;
     max-width: 900px;
     height: auto;
-    display: block;
+    min-height: 100px;
     object-fit: contain;
     border-radius: 12px;
+    margin: 10px auto;
 }
 
 /* Botão do Instagram */
