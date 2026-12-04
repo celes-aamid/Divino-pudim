@@ -107,7 +107,7 @@ p {
     display: block;
     width: 100%;
     max-width: 1800px;
-    height: auto;
+    height: 150;
     object-fit: contain;
 
     border: 3px solid #c99a52;
@@ -115,6 +115,7 @@ p {
 
     margin: 20px auto;
 }
+
 /* Botão do Instagram */
 .botao-instagram {
     display: inline-block;
