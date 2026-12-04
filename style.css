@@ -106,7 +106,7 @@ p {
 /* Imagem dos preços */
 #valores img {
     display: block;
-    width: 100%;
+    width: 500%;
     max-width: none;
     height: auto;
     object-fit: contain;
