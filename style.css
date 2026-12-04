@@ -1,0 +1,134 @@
+
+/* Configuração geral */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #261811;
+}
+
+/* Cabeçalho */
+header {
+    background: #261811;
+    color: white;
+    height: 46px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Página inicial */
+#inicio {
+    width: 100%;
+    min-height: calc(100vh - 46px);
+
+    background-image:
+        linear-gradient(#0003, #0003),
+        url("./pudim.png");
+
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+/* Título */
+h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+/* Textos */
+p {
+    font-size: 18px;
+}
+
+/* Botão */
+.botao {
+    display: inline-block;
+    background: #c99a52;
+    color: #261811;
+    text-decoration: none;
+    padding: 15px 25px;
+    margin-top: 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: #e6b96e;
+    transform: scale(1.05);
+}
+
+/* Página de valores */
+#valores {
+    min-height: auto;
+    background: #261811;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+
+    text-align: center;
+    padding: 86px 20px 50px;
+}
+
+/* Título dos valores */
+#valores h2 {
+    font-size: 40px;
+    margin-bottom: 8px;
+}
+
+/* Texto dos valores */
+#valores p {
+    margin-bottom: 8px;
+}
+
+/* Imagem dos preços */
+#valores img {
+    width: 100%;
+    max-width: none;
+    height: 720px;
+    display: block;
+    object-fit: fill;
+    border-radius: 12px;
+    margin: 0;
+}
+
+/* Botão do Instagram */
+.botao-instagram {
+    display: inline-block;
+    background: #c99a52;
+    color: #261811;
+    text-decoration: none;
+    padding: 12px 30px;
+    margin-top: 20px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao-instagram:hover {
+    background: #e6b96e;
+    transform: scale(1.05);
+}
