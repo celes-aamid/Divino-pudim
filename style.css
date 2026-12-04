@@ -106,7 +106,7 @@ p {
 #valores img {
     display: block;
     width: 100%;
-    max-width: 900px;
+    max-width: 100px;
     height: auto;
     min-height: 100px;
     object-fit: contain;
