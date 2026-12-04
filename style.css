@@ -231,8 +231,8 @@ p {
 
 /* Página de valores */
 #valores {
-    width: 100%;
-    min-height: 100vh;
+    width: 30%;
+    min-height: 150vh;
     background: #261811;
     color: white;
 
