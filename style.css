@@ -107,7 +107,7 @@ p {
     display: block;
     width: 100%;
     max-width: 1800px;
-    height: 150;
+    height: 50;
     object-fit: contain;
 
     border: 3px solid #c99a52;
